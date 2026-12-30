@@ -1,0 +1,10 @@
+{
+  "name": "我的专属应用源",
+  "identifier": "com.cqynx.lc-app-store",
+  "subtitle": "自制 iOS 应用无线远程发布源",
+  "description": "个人专属 LiveContainer 应用源：出门在外也能通过 5G/Wi-Fi 一键安装与覆盖更新自制 iOS 应用（保留原有数据）。",
+  "iconURL": "https://raw.githubusercontent.com/cqynx2024-web/lc-app-store/main/icon.png",
+  "tintColor": "#007AFF",
+  "website": "https://github.com/cqynx2024-web/lc-app-store",
+  "apps": []
+}
