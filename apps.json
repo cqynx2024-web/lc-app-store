@@ -15,11 +15,19 @@
       "localizedDescription": "净室开源商业人像修图与相机联机系统：100%免费无水印导出，支持五步保毛孔质感磨皮、多人合照分脸塑形、背景冻结液化、.cube 3D LUT、相机签名画框与家庭RTX 4090反重力ACP多轮AI修图。",
       "iconURL": "https://raw.githubusercontent.com/cqynx2024-web/lc-app-store/main/icons/app.png",
       "tintColor": "#E89B25",
-      "version": "2.0.0",
-      "versionDate": "2026-12-30T20:44:02Z",
-      "versionDescription": "v2.0.0 (Build 4)：五大商业暗房工作台、五步保毛孔磨皮、Apple Vision 76点五官微塑与冻结保护液化、四通道曲线与24轴HSL、索尼/徕卡EXIF画框拼图、Sony A7C2联机与反重力ACP多轮对话修图总监",
-      "downloadURL": "https://github.com/cqynx2024-web/lc-app-store/releases/download/app-v2.0.0-b4/app-v2.0.0-b4.ipa",
+      "version": "2.0.1",
+      "versionDate": "2026-12-30T21:20:18Z",
+      "versionDescription": "v2.0.1 (Build 5) 端到端真机验收版：内置跨平台输入模态框适配 iOS WKWebView、100%刚性背景冻结液化笔、大师EXIF签名画框排版校准、窄屏顶栏防挤压自适应与反重力ACP联机优化",
+      "downloadURL": "https://github.com/cqynx2024-web/lc-app-store/releases/download/app-v2.0.1-b5/app-v2.0.1-b5.ipa",
       "versions": [
+        {
+          "version": "2.0.1",
+          "buildNumber": "5",
+          "date": "2026-12-30T21:20:18Z",
+          "localizedDescription": "v2.0.1 (Build 5) 端到端真机验收版：内置跨平台输入模态框适配 iOS WKWebView、100%刚性背景冻结液化笔、大师EXIF签名画框排版校准、窄屏顶栏防挤压自适应与反重力ACP联机优化",
+          "downloadURL": "https://github.com/cqynx2024-web/lc-app-store/releases/download/app-v2.0.1-b5/app-v2.0.1-b5.ipa",
+          "size": 412622
+        },
         {
           "version": "2.0.0",
           "buildNumber": "4",
